@@ -31,7 +31,7 @@ function formatValue(key, value) {
 
 async function loadKpis() {
   try {
-    const response = await fetch("data/processed/kpi_summary.json");
+    const response = await fetch("site-assets/kpi_summary.json");
     const data = await response.json();
     const orderedKeys = [
       "total_revenue",

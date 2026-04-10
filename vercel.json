@@ -11,9 +11,7 @@
     { "src": "sql/**", "use": "@vercel/static" },
     { "src": "src/**", "use": "@vercel/static" },
     { "src": "notebooks/**", "use": "@vercel/static" },
-    { "src": "outputs/figures/**", "use": "@vercel/static" },
-    { "src": "outputs/reports/**", "use": "@vercel/static" },
-    { "src": "data/processed/kpi_summary.json", "use": "@vercel/static" }
+    { "src": "site-assets/**", "use": "@vercel/static" }
   ],
   "routes": [
     { "handle": "filesystem" },
