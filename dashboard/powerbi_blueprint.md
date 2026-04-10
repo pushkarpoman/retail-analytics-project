@@ -1,6 +1,6 @@
 # Dashboard Blueprint
 
-Build a 4-page Power BI or Tableau dashboard using the generated CSV files in `data/processed/`.
+Build a 4-page Power BI dashboard using the generated CSV files in `data/processed/` and the build assets in this folder.
 
 ## Page 1: Executive Overview
 
@@ -33,9 +33,9 @@ Build a 4-page Power BI or Tableau dashboard using the generated CSV files in `d
 
 ## Page 4: Forecasting
 
-- Historical monthly sales vs 6-month forecast
+- Historical monthly sales vs ARIMA 6-month forecast
+- Confidence interval using `LowerCI` and `UpperCI`
 - Forecast total for next 6 months
-- Seasonal commentary card
 - Inventory planning recommendation
 
 ## Suggested Visual Design
@@ -52,3 +52,13 @@ Build a 4-page Power BI or Tableau dashboard using the generated CSV files in `d
 - `rfm_cluster_profiles.csv`
 - `monthly_sales.csv`
 - `sales_forecast.csv`
+- `top_products.csv`
+- `top_customers.csv`
+- `country_performance.csv`
+- `category_performance.csv`
+
+## Supporting Files
+
+- `powerbi_build_guide.md`
+- `powerbi_measures.dax`
+- `powerbi_theme.json`

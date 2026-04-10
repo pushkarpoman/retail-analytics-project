@@ -9,5 +9,7 @@ data/processed/*.json
 outputs/figures/*.png
 outputs/reports/*.md
 outputs/.matplotlib/
+outputs/excel/*.xlsx
+data/sqlite/*.db
 
 .vercel

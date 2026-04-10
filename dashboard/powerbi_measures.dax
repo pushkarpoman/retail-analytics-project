@@ -1,0 +1,22 @@
+Total Revenue = SUM(clean_retail_transactions[SalesAmount])
+
+Total Profit = SUM(clean_retail_transactions[Profit])
+
+Total Orders = DISTINCTCOUNT(clean_retail_transactions[InvoiceNo])
+
+Total Customers = DISTINCTCOUNT(clean_retail_transactions[CustomerID])
+
+Average Order Value =
+DIVIDE(
+    [Total Revenue],
+    [Total Orders]
+)
+
+Forecast Revenue Next 6 Months =
+SUM(sales_forecast[ForecastSales])
+
+Champion Customers =
+CALCULATE(
+    DISTINCTCOUNT(rfm_segments[CustomerID]),
+    rfm_segments[Segment] = "Champions"
+)

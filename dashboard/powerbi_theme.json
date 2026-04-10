@@ -1,0 +1,14 @@
+{
+  "name": "Retail Analytics Theme",
+  "foreground": "#1F2933",
+  "background": "#F6F1E8",
+  "tableAccent": "#0E5A5A",
+  "dataColors": [
+    "#0E5A5A",
+    "#E08E45",
+    "#5C7C89",
+    "#83A598",
+    "#C76D52",
+    "#C9B37E"
+  ]
+}

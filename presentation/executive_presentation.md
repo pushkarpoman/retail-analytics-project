@@ -14,7 +14,8 @@
 - Cleaned and structured transaction-level sales data.
 - Performed EDA on sales trends, categories, and regions.
 - Built RFM-based customer segments with K-Means clustering.
-- Forecasted sales for the next 6 months.
+- Forecasted sales for the next 6 months using ARIMA.
+- Built a Streamlit dashboard and prepared Power BI-ready reporting assets.
 
 ## Slide 4: KPI Snapshot
 
@@ -39,7 +40,7 @@
 ## Slide 7: Forecasting Insights
 
 - Compare historical sales with forecast.
-- Explain how seasonality influences demand planning.
+- Explain how ARIMA forecasting supports demand planning.
 - Recommend monthly forecast refresh and safety stock planning.
 
 ## Slide 8: Recommendations
@@ -59,6 +60,6 @@
 ## Slide 10: Next Steps
 
 - Replace the synthetic dataset with a real public retail dataset
-- Publish the dashboard
-- Add a Streamlit app
+- Publish the Power BI dashboard through Power BI Service
+- Deploy the Streamlit app through Streamlit Community Cloud
 - Translate the project summary into German for applications
