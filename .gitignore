@@ -8,3 +8,6 @@ data/processed/*.csv
 data/processed/*.json
 outputs/figures/*.png
 outputs/reports/*.md
+outputs/.matplotlib/
+
+.vercel

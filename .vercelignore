@@ -1,3 +1,4 @@
 data/raw
 data/processed/clean_retail_transactions.csv
 notebooks
+requirements.txt

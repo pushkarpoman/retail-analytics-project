@@ -1,3 +1,22 @@
 {
-  "cleanUrls": true
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "styles.css", "use": "@vercel/static" },
+    { "src": "app.js", "use": "@vercel/static" },
+    { "src": "README.md", "use": "@vercel/static" },
+    { "src": "dashboard/**", "use": "@vercel/static" },
+    { "src": "presentation/**", "use": "@vercel/static" },
+    { "src": "sql/**", "use": "@vercel/static" },
+    { "src": "src/**", "use": "@vercel/static" },
+    { "src": "notebooks/**", "use": "@vercel/static" },
+    { "src": "outputs/figures/**", "use": "@vercel/static" },
+    { "src": "outputs/reports/**", "use": "@vercel/static" },
+    { "src": "data/processed/kpi_summary.json", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/", "dest": "/index.html" }
+  ]
 }
